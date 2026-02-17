@@ -27,7 +27,7 @@ Model deployment via Flask UI
 ![UI Screenshot](Images/UI-Output.png)
 
 ## Project Architecture
-![Architecture Preview](Images/System Architecture.png)
+![Architecture Preview](Images/System_Architecture.png)
 
 🧠 Machine Learning Models Tested
 
